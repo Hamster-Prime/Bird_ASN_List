@@ -6,27 +6,27 @@
 
 ## 📊 统计信息
 
-**最后更新时间：** 2026-12-10 13:00:03 UTC
+**最后更新时间：** 2026-12-11 13:41:21 UTC
 
 ### 📦 概览
 - **包含数据的 ASN 总数：** 10
-- **IPv4 CIDR 总数：** 109
+- **IPv4 CIDR 总数：** 108
 - **IPv6 CIDR 总数：** 41
 
 ### 🛠️ ASN CIDR 详情列表
 
 | ASN | 名称 | IPv4 数量 | IPv6 数量 | 更新时间 (UTC) |
 |-----|------|-----------|-----------|----------------|
-| AS32590 | Valve Corporation | 45 | 35 | 2026-12-10 12:58:33 |
-| AS44907 | Telegram Messenger Inc | 3 | 1 | 2026-12-10 12:58:47 |
-| AS51894 | Mikrotikls SIA | 2 | 1 | 2026-12-10 12:58:18 |
-| AS59930 | Telegram Messenger Inc | 2 | 1 | 2026-12-10 12:59:10 |
-| AS62014 | Telegram Messenger Inc | 7 | 1 | 2026-12-10 12:58:59 |
-| AS62041 | Telegram Messenger Inc | 24 | 1 | 2026-12-10 12:59:19 |
-| AS211157 | Telegram Messenger Inc | 2 | 1 | 2026-12-10 12:59:27 |
-| AS396856 | Sharon Networks, LLC | 14 | 0 | 2026-12-10 12:58:03 |
-| AS402075 | Peekabo Networks | 4 | 0 | 2026-12-10 12:59:40 |
-| AS402139 | Peekabo Networks | 6 | 0 | 2026-12-10 12:59:51 |
+| AS32590 | Valve Corporation | 45 | 35 | 2026-12-11 13:39:50 |
+| AS44907 | Telegram Messenger Inc | 2 | 1 | 2026-12-11 13:40:05 |
+| AS51894 | Mikrotikls SIA | 2 | 1 | 2026-12-11 13:39:29 |
+| AS59930 | Telegram Messenger Inc | 2 | 1 | 2026-12-11 13:40:26 |
+| AS62014 | Telegram Messenger Inc | 7 | 1 | 2026-12-11 13:40:16 |
+| AS62041 | Telegram Messenger Inc | 24 | 1 | 2026-12-11 13:40:39 |
+| AS211157 | Telegram Messenger Inc | 2 | 1 | 2026-12-11 13:40:49 |
+| AS396856 | Sharon Networks, LLC | 14 | 0 | 2026-12-11 13:39:19 |
+| AS402075 | Peekabo Networks | 4 | 0 | 2026-12-11 13:40:59 |
+| AS402139 | Peekabo Networks | 6 | 0 | 2026-12-11 13:41:07 |
 
 ---
 *此信息由 GitHub Actions 自动更新*
